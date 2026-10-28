@@ -145,7 +145,7 @@ const bottomNav = (t, activeKey) => `<div class="bottomnav">
 </div>`
 
 const appHeader = (t) => `<div style="background:${C.surface};padding:14px 20px;">
-  <div style="font-size:21px;font-weight:800;color:${C.orange};">CS2 SkinFlip</div>
+  <div style="font-size:21px;font-weight:800;color:${C.orange};">SkinFlip</div>
   <div style="font-size:12px;color:${C.text2};">${t.t('home_subtitle')}</div>
 </div>`
 
@@ -449,7 +449,7 @@ body {
 <div style="padding-left:66px; max-width:600px;">
   <div style="display:flex;align-items:center;gap:10px;margin-bottom:20px;">
     <span style="width:10px;height:10px;border-radius:50%;background:${C.orange};box-shadow:0 0 10px ${C.orange};"></span>
-    <span style="font-size:17px;font-weight:700;letter-spacing:3px;color:${C.text2};">CS2 SKINFLIP</span>
+    <span style="font-size:17px;font-weight:700;letter-spacing:3px;color:${C.text2};">SKINFLIP</span>
   </div>
   <div style="height:112px;display:flex;align-items:center;">
     <div style="font-size:46px;font-weight:800;line-height:1.14;letter-spacing:-.5px;" data-fit-min="24">${c(loc.play, 'fg_headline')}</div>

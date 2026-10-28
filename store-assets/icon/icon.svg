@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108">
+  <defs>
+    <radialGradient id="bg" cx="54" cy="54" r="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#1C2433"/>
+      <stop offset="1" stop-color="#0D1117"/>
+    </radialGradient>
+  </defs>
+  <rect width="108" height="108" fill="url(#bg)"/>
+  <!-- Silueta del AWP (Accuracy International AW): stock thumbhole con almohadilla,
+       carcasa larga, cargador, mira con torreta y freno de boca. Dibujada en
+       horizontal en un lienzo 200x40 a partir de las proporciones del rifle real
+       y girada. Sin arte de skins ni logos. -->
+  <g fill="#FF6B35" transform="translate(53 50) rotate(-35) scale(0.34) translate(-99.5 -21)">
+    <path fill-rule="evenodd" d="M0,16 Q0,15 1,15 L9.5,15 L55,15.5 L57,14 L127,14 Q129,14 129,16 L129,21 Q129,22.5 127.5,22.5 L80,24 L79,24 L78.5,30.5 L67,30.5 L66.5,24.5 L65,24.5 L54,27.5 L53.5,28 L50,38.3 Q49.5,39.5 48,39.5 L42,39.5 Q40.5,39.5 40.5,38 L37.8,34.8 Q35,31.5 29.7,31 L9.5,30.5 L9.5,36.7 Q9.5,37.5 8.5,37.5 L1,37.5 Q0,37.5 0,36.5 Z M36.8,26 A5.2,4 0 1,0 47.2,26 A5.2,4 0 1,0 36.8,26 Z"/>
+    <path fill="none" stroke="#FF6B35" stroke-width="1.6" stroke-linecap="round" d="M64,24.5 Q64,30.5 59,30.5 Q55,30.5 54,28"/>
+    <path d="M48,6 Q48,4.4 49.5,4.4 L51,4.4 L58,6 L94.5,6 L101,3.6 L105,3.6 Q106,3.6 106,4.6 L106,11.5 Q106,12.5 105,12.5 L101,12.5 L94.5,10.2 L58,10.2 L51,11.2 L49.5,11.2 Q48,11.2 48,9.6 Z"/>
+    <path d="M74.5,2.3 L80,2.3 Q80.5,2.3 80.5,2.8 L80.5,6.2 L74,6.2 L74,2.8 Q74,2.3 74.5,2.3 Z"/>
+    <path d="M60.8,10 L63.8,10 L63.8,14.2 L60.8,14.2 Z M86.4,10 L89.4,10 L89.4,14.2 L86.4,14.2 Z"/>
+    <path d="M127,14.8 L187,15.1 L187,17.9 L127,18.2 Z"/>
+    <path d="M186.8,13.9 L198.2,13.9 Q199,13.9 199,14.7 L199,18.3 Q199,19.1 198.2,19.1 L186.8,19.1 Q186,19.1 186,18.3 L186,14.7 Q186,13.9 186.8,13.9 Z"/>
+  </g>
+  <!-- Insignia de tendencia -->
+  <circle cx="70" cy="70" r="10.5" fill="#0D1117"/>
+  <g transform="translate(70 70) scale(0.71) translate(-72 -72)">
+    <circle cx="72" cy="72" r="12" fill="#3FB950"/>
+    <path fill="none" stroke="#0D1117" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" d="M65.5,76.5 L70,71 L73,74 L77.5,68.5"/>
+    <path fill="#0D1117" stroke="#0D1117" stroke-width="1" stroke-linejoin="round" d="M80.5,65 L80,71.3 L74.8,67.6 Z"/>
+  </g>
+</svg>

@@ -35,7 +35,19 @@ Console no los lee**: hay que copiarlos a mano por idioma. Los limites de Play
 (30 / 80 / 4000 caracteres) no los valida nada automaticamente.
 
 `out/` y `src/html/` son artefactos generados y estan gitignorados; `src/icon.png`
-es fuente y lo consume el feature graphic.
+lo consume el feature graphic.
+
+**Icono:** la fuente es `store-assets/icon/icon.svg`, espejada a mano en
+`android/.../drawable/ic_launcher_{background,foreground}.xml` (adaptive icon
+vectorial, sin PNG por densidad: minSdk 26). `node store-assets/icon/render.mjs
+<out.png> 512 "18 18 72 72"` genera el icono de 512 de Play
+(`android/app/src/main/ic_launcher-playstore.png`) y `screenshots/src/icon.png`.
+
+**Nada de marca de Valve en la ficha.** El 2026-10-28 Play marco la app por
+Impersonation (titulo "CS2 SkinFlip", icono con un AWP Dragon Lore y emblemas
+CT/T, descripciones con CS2/CS:GO/Steam/StatTrak™ repetidos). Titulo, icono y
+descripcion corta van sin marcas de terceros; la larga nombra "Counter-Strike 2"
+una vez como descripcion mas el aviso de no afiliacion.
 
 ---
 
