@@ -21,6 +21,24 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # GitHub disables scheduled workflows after 60 days without repo activity
+  # (it happened on 2026-12-11: prices stopped refreshing and the SEO site
+  # stopped deploying). Re-enabling a workflow through the API resets that
+  # counter, so doing it every run keeps both schedules alive with no dummy
+  # commits. A separate job so it still runs when the refresh itself fails.
+  keepalive:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - name: Keep the scheduled workflows enabled
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for wf in refresh-prices.yml deploy-web.yml; do
+            gh api -X PUT "repos/${{ github.repository }}/actions/workflows/$wf/enable"
+          done
+
   refresh:
     runs-on: ubuntu-latest
     steps:
